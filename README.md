@@ -1,4 +1,13 @@
-## Hi there 👋
+# Hi guys
+### This is my about me... if you read it you'll probably know more about me.
+
+#### *Business First*
+- I'm interested in learning how to code so I can eventually work on cool stuff like making a roblox game.
+- I'm currently working on suviving (potentially thriving in) APCSA- yay so fun!!
+
+#### *Fun Second*
+- I prefer dogs to cats.
+- My favorite color is pink. (specifically this shade: '#FF87D8')
 
 <!--
 **0oksqm/0oksqm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
